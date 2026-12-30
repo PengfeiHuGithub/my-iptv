@@ -3217,20 +3217,24 @@ https://v.lzcdn28.com/20260217/8616_1de9f6e5/index.m3u8
 https://mursor.ottiptv.cc/yy/1382741639
 #EXTINF:-1 tvg-name="音乐欣赏" tvg-logo="https://live.fanmingming.cn/tv/音乐欣赏.png" group-title="04-数字/付费/轮播频道",音乐欣赏
 http://61.221.215.25:8800/hls/49/index.m3u8
-#EXTINF:-1 tvg-name="PhoenixDE" group-title="05-香港/凤凰频道",PhoenixDE
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/5CM5SY98BF24PL/31357/index.m3u8
-#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="05-香港/凤凰频道",凤凰中文
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="05-香港/凤凰频道",凤凰卫视中文台
+http://bobohome.ignorelist.com:20247/fengshows?id=2
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="05-香港/凤凰频道",凤凰卫视中文台
+http://116.77.33.98:44330/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="05-香港/凤凰频道",凤凰卫视中文台
 https://cdn6.cc.cd/163189/fhzw
-#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="05-香港/凤凰频道",凤凰中文
-https://cdn.qd.je/163189/fhzw
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="05-香港/凤凰频道",凤凰资讯
-https://cdn.qd.je/163189/fhzx
-#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰资讯台.png" group-title="05-香港/凤凰频道",凤凰资讯
-http://r.jdshipin.com/0Rp07
-#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="05-香港/凤凰频道",凤凰香港
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="05-香港/凤凰频道",凤凰卫视资讯台
+http://bobohome.ignorelist.com:20247/fengshows?id=1
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="05-香港/凤凰频道",凤凰卫视资讯台
+http://120.234.44.98:18180/TV00000000000000000009@HHZT
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="05-香港/凤凰频道",凤凰卫视资讯台
+http://www.yao87.com:4022/udp/239.76.246.135:1234
+#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="05-香港/凤凰频道",凤凰卫视香港台
+http://bobohome.ignorelist.com:20247/fengshows?id=3
+#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="05-香港/凤凰频道",凤凰卫视香港台
+http://120.234.44.98:18180/TV00000000000000000024@HHZT
+#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="05-香港/凤凰频道",凤凰卫视香港台
 https://cdn6.cc.cd/163189/fhhk
-#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰香港台.png" group-title="05-香港/凤凰频道",凤凰香港
-http://r.jdshipin.com/yDoTN
 #EXTINF:-1 tvg-name="TVB1" group-title="05-香港/凤凰频道",TVB1
 https://cdn6.cc.cd/163189/tvb1
 #EXTINF:-1 tvg-name="TVB1" group-title="05-香港/凤凰频道",TVB1
